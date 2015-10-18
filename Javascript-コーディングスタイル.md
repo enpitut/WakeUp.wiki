@@ -24,7 +24,7 @@ function foo(parameter1, parameter2) {
 ```
 
 ## 変数宣言
-  * 外部のHTML（SpecRunner.htmlやpopup.htmlなど）に公開したいグローバル変数はvarで宣言
+  * 外部のHTML（SpecRunner.htmlやpopup.htmlなど）や他のjsファイルに公開したいグローバル変数はvarで宣言
   * それ以外の変数はletで宣言
 
 ## 識別子名
