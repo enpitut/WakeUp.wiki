@@ -17,7 +17,7 @@ $ npm install
 $ npm test
 ```
 Windows の場合
-何らかの手段でNode.jsをインストールしたのち
+何らかの手段でNode.jsとMINGWをインストールしたのち
 ```
 $ npm update -g
 $ git clone git@github.com:enpitut/WakeUp.git
