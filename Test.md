@@ -16,3 +16,12 @@ $ cd WakeUp/chrome_extension
 $ npm install
 $ npm test
 ```
+Windows の場合
+何らかの手段でNode.jsをインストールしたのち
+```
+$ npm update -g
+$ git clone git@github.com:enpitut/WakeUp.git
+$ cd WakeUp/chrome_extension
+$ npm install
+$ ./node_modules/karma/bin/karma start --single-run
+```
