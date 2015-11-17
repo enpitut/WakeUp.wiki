@@ -1,5 +1,6 @@
 ## 使用ツール
 - Jasmine
+- Karma
 - TravisCI
 
 ## 関連イシュー
